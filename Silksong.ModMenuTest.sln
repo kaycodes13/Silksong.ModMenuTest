@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoMenu", "AutoMenu\AutoMenu.csproj", "{C9BBEC23-4469-866D-A1B7-E72F08C9EEAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ManualMenu", "ManualMenu\ManualMenu.csproj", "{DE204721-A33E-F72C-722A-47CBF086A055}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9BBEC23-4469-866D-A1B7-E72F08C9EEAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9BBEC23-4469-866D-A1B7-E72F08C9EEAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9BBEC23-4469-866D-A1B7-E72F08C9EEAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9BBEC23-4469-866D-A1B7-E72F08C9EEAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE204721-A33E-F72C-722A-47CBF086A055}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE204721-A33E-F72C-722A-47CBF086A055}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE204721-A33E-F72C-722A-47CBF086A055}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE204721-A33E-F72C-722A-47CBF086A055}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

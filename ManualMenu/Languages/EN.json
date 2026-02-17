@@ -1,0 +1,9 @@
+﻿{
+	"BOOL_LABEL": "First Option",
+	"ENUM_LABEL": "Second Option",
+	"ENUM_ValueOne": "First",
+	"ENUM_ValueTwo": "Second",
+	"ENUM_ValueThree": "Third",
+
+	"BUTTON": "Wow, a button"
+}
